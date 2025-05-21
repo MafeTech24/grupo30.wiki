@@ -1,0 +1,3 @@
+Welcome to the grupo30 wiki!
+20/05/2025 a las 21hs nos reunimos para planificar el trabajo grupal y la evidencia 0.
+Participamos de la reunión: ..... 
